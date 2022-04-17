@@ -1,0 +1,1 @@
+Editing Запуск ОС в виртуальной машине VMware Workstation
